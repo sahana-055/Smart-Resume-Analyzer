@@ -1,0 +1,10 @@
+# Runtime dependencies for the Streamlit web app
+streamlit>=1.20
+PyPDF2>=3.0
+python-docx>=0.8
+plotly
+pandas
+
+# Optional (for advanced parsing / NLP)
+# pdfplumber
+# spacy

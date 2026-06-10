@@ -1,0 +1,31 @@
+:root{
+  --bg:#0f1724;
+  --card:#ffffff11;
+  --glass:#ffffff15;
+  --accent1:#7b61ff;
+  --accent2:#00bcd4;
+  --muted:#cbd5e1;
+}
+
+body{background:linear-gradient(135deg,#0b1020 0%, #0f1730 100%); color:var(--muted); font-family:Inter, sans-serif}
+
+.hero{color:white; font-size:32px}
+.card{padding:18px; border-radius:12px; background:var(--card); box-shadow:0 6px 18px rgba(11,16,32,0.6)}
+.glass{backdrop-filter: blur(8px); background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02)); border:1px solid rgba(255,255,255,0.06)}
+.ats-preview{font-size:48px; color:var(--accent1); text-align:center}
+.features{display:flex; gap:12px; margin-top:12px}
+.feature{flex:1; background:rgba(255,255,255,0.03); padding:12px; border-radius:10px}
+
+/* Responsive tweaks */
+@media (max-width:600px){
+  .hero{font-size:20px}
+  .features{flex-direction:column}
+}
+
+/* Streamlit specific overrides */
+.stMarkdown{font-family:Inter, sans-serif}
+
+/* Buttons */
+button{background:linear-gradient(90deg,var(--accent1),var(--accent2)); color:white; border-radius:8px}
+
+a{color:var(--accent2)}
